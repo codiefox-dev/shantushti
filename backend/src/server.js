@@ -4,6 +4,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import rateLimit from 'express-rate-limit';
 import { connectDB } from './config/db.js';
+import { ensureSeedData } from './seed/ensureSeedData.js';
 import healthRouter from './routes/health.js';
 import authRouter from './routes/auth.js';
 import appointmentsRouter from './routes/appointments.js';
@@ -74,7 +75,8 @@ app.use((err, _req, res, _next) => {
 });
 
 connectDB()
-  .then(() => {
+  .then(async () => {
+    await ensureSeedData();
     app.listen(PORT, () => {
       console.log(`Lunar Shades x Shantushti API running on http://localhost:${PORT}`);
     });

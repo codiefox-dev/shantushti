@@ -30,6 +30,13 @@ router.post('/login', async (req, res, next) => {
       }).select('+passwordHash');
 
       if (!user) {
+        const totalAdmins = await AdminUser.countDocuments();
+        if (totalAdmins === 0) {
+          return res.status(503).json({
+            error:
+              'No admin account is seeded in the database yet. Set ADMIN_SEED_USERNAME and ADMIN_SEED_PASSWORD on the server and redeploy.',
+          });
+        }
         return res.status(401).json({ error: 'Invalid username or password' });
       }
 
