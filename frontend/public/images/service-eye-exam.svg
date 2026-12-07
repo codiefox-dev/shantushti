@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#F5F7FA"/>
+  <circle cx="400" cy="270" r="190" fill="#EAF4FC"/>
+  <circle cx="400" cy="270" r="145" stroke="#1268B3" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Precision Phoropter Instrument -->
+  <rect x="382" y="60" width="36" height="82" rx="8" fill="#092B57"/>
+  <rect x="234" y="142" width="332" height="214" rx="44" fill="#FFFFFF" stroke="#092B57" stroke-width="6"/>
+  <!-- Left Dial Assembly -->
+  <circle cx="318" cy="248" r="64" fill="#EAF4FC" stroke="#092B57" stroke-width="5"/>
+  <circle cx="318" cy="248" r="40" fill="#FFFFFF" stroke="#1268B3" stroke-width="3"/>
+  <circle cx="318" cy="248" r="18" fill="#1268B3" fill-opacity="0.18" stroke="#092B57" stroke-width="2"/>
+  <line x1="286" y1="248" x2="350" y2="248" stroke="#1268B3" stroke-opacity="0.4" stroke-width="1.5"/>
+  <line x1="318" y1="216" x2="318" y2="280" stroke="#1268B3" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Right Dial Assembly -->
+  <circle cx="482" cy="248" r="64" fill="#EAF4FC" stroke="#092B57" stroke-width="5"/>
+  <circle cx="482" cy="248" r="40" fill="#FFFFFF" stroke="#1268B3" stroke-width="3"/>
+  <circle cx="482" cy="248" r="18" fill="#1268B3" fill-opacity="0.18" stroke="#092B57" stroke-width="2"/>
+  <line x1="450" y1="248" x2="514" y2="248" stroke="#1268B3" stroke-opacity="0.4" stroke-width="1.5"/>
+  <line x1="482" y1="216" x2="482" y2="280" stroke="#1268B3" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Bridge & Adjustment Knobs -->
+  <rect x="386" y="168" width="28" height="62" rx="14" fill="#092B57"/>
+  <rect x="196" y="232" width="38" height="32" rx="10" fill="#1268B3"/>
+  <rect x="566" y="232" width="38" height="32" rx="10" fill="#1268B3"/>
+  <text x="400" y="472" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#092B57">COMPREHENSIVE REFRACTION &amp; DIAGNOSIS</text>
+</svg>

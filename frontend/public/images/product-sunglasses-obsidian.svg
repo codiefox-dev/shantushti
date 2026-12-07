@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" fill="none">
+  <rect width="640" height="440" fill="#F5F7FA"/>
+  <ellipse cx="320" cy="348" rx="190" ry="18" fill="#092B57" fill-opacity="0.08"/>
+  <ellipse cx="320" cy="346" rx="145" ry="9" fill="#092B57" fill-opacity="0.06"/>
+  <defs>
+    <linearGradient id="obsidianFrame" x1="120" y1="130" x2="520" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222A35"/>
+      <stop offset="50%" stop-color="#11161D"/>
+      <stop offset="100%" stop-color="#0A0D12"/>
+    </linearGradient>
+    <linearGradient id="sunLens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C3542"/>
+      <stop offset="55%" stop-color="#171E28"/>
+      <stop offset="100%" stop-color="#0D1219"/>
+    </linearGradient>
+    <linearGradient id="lensSheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#1268B3" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & Right Temples receding in 3/4 perspective -->
+  <path d="M138 176 L262 126 C272 122 282 125 288 134 L296 146 L278 152 L268 140 L146 188 Z" fill="#161C24"/>
+  <path d="M472 162 L554 128 C563 125 572 129 576 138 L580 148 L560 154 L554 143 L478 174 Z" fill="#1C232D"/>
+  <!-- Front Frame Bridge & Rims -->
+  <path d="M126 168 C126 156 136 150 152 150 L272 150 C286 150 296 156 300 166 C308 164 316 164 324 166 C330 155 340 150 356 150 L466 150 C482 150 492 156 492 168 L490 198 C488 242 466 276 420 278 C374 280 342 252 332 212 C328 196 318 190 310 190 C302 190 292 196 288 212 C278 252 246 280 200 278 C154 276 130 242 126 198 Z" fill="url(#obsidianFrame)"/>
+  <!-- Left Lens -->
+  <path d="M142 172 C142 164 148 160 158 160 L264 160 C276 160 282 166 282 178 L279 204 C273 238 248 264 205 264 C164 264 144 238 142 202 Z" fill="url(#sunLens)"/>
+  <path d="M146 170 L205 160 L168 252 C152 240 144 220 142 200 Z" fill="url(#lensSheen)"/>
+  <!-- Right Lens -->
+  <path d="M338 178 C338 166 344 160 356 160 L460 160 C470 160 476 164 476 172 L476 202 C474 238 454 264 415 264 C372 264 347 238 341 204 Z" fill="url(#sunLens)"/>
+  <path d="M344 170 L402 160 L368 248 C352 236 344 216 341 198 Z" fill="url(#lensSheen)"/>
+  <!-- Subtle Hinge Pins -->
+  <rect x="133" y="170" width="6" height="3" rx="1.5" fill="#B8C4D4"/>
+  <rect x="480" y="170" width="6" height="3" rx="1.5" fill="#B8C4D4"/>
+  <!-- Top Edge Specular Highlight -->
+  <path d="M152 152 L272 152 M356 152 L466 152" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="320" y="396" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2.2" fill="#4A5B71">LUNAR SHADES · SAMPLE STUDIO</text>
+</svg>

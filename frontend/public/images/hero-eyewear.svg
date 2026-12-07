@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <defs>
+    <linearGradient id="archStudio" x1="0" y1="0" x2="640" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA"/>
+      <stop offset="65%" stop-color="#EAF2FA"/>
+      <stop offset="100%" stop-color="#DCE8F5"/>
+    </linearGradient>
+    <linearGradient id="plinthV" x1="0" y1="530" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2ECF6"/>
+    </linearGradient>
+    <linearGradient id="frameArch" x1="110" y1="270" x2="530" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#092B57"/>
+      <stop offset="50%" stop-color="#142338"/>
+      <stop offset="100%" stop-color="#092B57"/>
+    </linearGradient>
+    <linearGradient id="lensArch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#1268B3" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#092B57" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#archStudio)"/>
+  <!-- Soft Architectural Sunlight Diagonal -->
+  <polygon points="390,0 640,0 640,580 180,800 80,800" fill="#FFFFFF" fill-opacity="0.4"/>
+  <!-- Calibration Rings -->
+  <circle cx="320" cy="360" r="210" stroke="#092B57" stroke-opacity="0.06" stroke-width="1"/>
+  <circle cx="320" cy="360" r="155" stroke="#1268B3" stroke-opacity="0.09" stroke-dasharray="6 8" stroke-width="1.2"/>
+  <!-- Studio Display Plinth -->
+  <rect x="0" y="535" width="640" height="265" fill="url(#plinthV)"/>
+  <line x1="0" y1="535" x2="640" y2="535" stroke="#D1E6F7" stroke-width="1.5"/>
+  <!-- Tiered Marble Pedestal -->
+  <rect x="108" y="476" width="424" height="59" rx="8" fill="#FFFFFF" stroke="#D7E4F1" stroke-width="1.5"/>
+  <ellipse cx="320" cy="472" rx="188" ry="16" fill="#092B57" fill-opacity="0.09"/>
+  <!-- Temple Arms -->
+  <path d="M124 328 L244 268 C254 263 266 268 270 278 L250 286 L134 344 Z" fill="#0C1C33"/>
+  <path d="M494 316 L562 280 C572 275 582 280 586 290 L564 298 L500 330 Z" fill="#132A4A"/>
+  <!-- Main Optical Frame -->
+  <path d="M112 316 C112 302 124 294 142 294 L274 294 C290 294 300 302 304 316 C314 312 326 312 336 316 C340 302 350 294 366 294 L492 294 C510 294 522 302 522 316 L520 366 C518 408 488 438 434 440 C380 442 350 410 342 366 C336 346 326 338 320 338 C314 338 304 346 298 366 C290 410 260 442 206 440 C152 438 118 408 112 366 Z" fill="url(#frameArch)"/>
+  <!-- Precision Lenses -->
+  <path d="M130 322 C130 312 138 306 150 306 L266 306 C278 306 286 314 286 328 L280 364 C274 398 250 424 206 424 C162 424 134 398 130 360 Z" fill="url(#lensArch)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+  <path d="M354 328 C354 314 362 306 374 306 L486 306 C498 306 506 312 506 322 L506 360 C502 398 474 424 432 424 C388 424 364 398 358 364 Z" fill="url(#lensArch)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+  <!-- Lens Glints -->
+  <path d="M160 310 L192 310 L156 412 L138 400 Z" fill="#FFFFFF" fill-opacity="0.48"/>
+  <path d="M382 310 L414 310 L378 412 L360 400 Z" fill="#FFFFFF" fill-opacity="0.48"/>
+  <!-- Gold/Amber Hinge Signature -->
+  <rect x="120" y="320" width="8" height="3.5" rx="1.75" fill="#FFC928"/>
+  <rect x="506" y="320" width="8" height="3.5" rx="1.75" fill="#FFC928"/>
+</svg>

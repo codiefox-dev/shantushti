@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF4FC"/>
+      <stop offset="70%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E4EBF2"/>
+    </linearGradient>
+    <linearGradient id="vanBody" x1="120" y1="120" x2="840" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FB"/>
+    </linearGradient>
+    <linearGradient id="vanNavyWave" x1="120" y1="280" x2="860" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#092B57"/>
+      <stop offset="100%" stop-color="#1268B3"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" fill="url(#skyBg)"/>
+  <!-- Ground Pavement -->
+  <rect x="0" y="438" width="960" height="122" fill="#DCE4EE"/>
+  <ellipse cx="485" cy="452" rx="375" ry="22" fill="#092B57" fill-opacity="0.14"/>
+  <!-- Roof A/C & Awning Unit -->
+  <rect x="430" y="106" width="160" height="22" rx="8" fill="#092B57"/>
+  <rect x="448" y="112" width="124" height="8" rx="3" fill="#1268B3"/>
+  <rect x="320" y="122" width="500" height="12" rx="5" fill="#DCE6F2" stroke="#B6C7DA"/>
+  <!-- Main Van Chassis -->
+  <path d="M126 392 L126 286 C126 266 138 250 158 242 L242 150 C258 134 278 128 308 128 L792 128 C824 128 844 148 844 180 L844 398 C844 412 832 422 818 422 L152 422 C136 422 126 410 126 392 Z" fill="url(#vanBody)" stroke="#C8D6E5" stroke-width="2"/>
+  <!-- Sweeping Blue Livery Wave -->
+  <path d="M126 350 C250 320 390 365 540 356 C675 348 765 316 844 328 L844 412 C844 418 838 422 828 422 L144 422 C134 422 126 414 126 402 Z" fill="url(#vanNavyWave)"/>
+  <path d="M126 336 C250 306 390 350 540 342 C675 334 765 302 844 314 L844 328 C765 316 675 348 540 356 C390 365 250 320 126 350 Z" fill="#3898E0"/>
+  <!-- Windshield & Cab Window -->
+  <path d="M168 244 L244 156 C256 144 272 140 296 140 L310 140 L310 248 L168 248 Z" fill="#17263B"/>
+  <path d="M180 240 L248 162 L274 162 L214 240 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M326 148 L412 148 L412 246 L326 246 Z" fill="#1E314A"/>
+  <!-- Front Grille & Headlight -->
+  <rect x="128" y="294" width="38" height="44" rx="8" fill="#17263B"/>
+  <rect x="128" y="346" width="52" height="24" rx="10" fill="#EAF4FC" stroke="#9AB0C9"/>
+  <!-- Open Clinic Door Interior Bay -->
+  <rect x="434" y="154" width="186" height="248" rx="10" fill="#0D223E"/>
+  <rect x="442" y="162" width="170" height="232" rx="6" fill="#F5F9FE"/>
+  <!-- Clinic Interior: Examination Chair, Phoropter & Monitor -->
+  <rect x="546" y="176" width="56" height="38" rx="5" fill="#092B57"/>
+  <circle cx="574" cy="195" r="9" fill="#1268B3"/>
+  <circle cx="574" cy="195" r="4" fill="#EAF4FC"/>
+  <path d="M464 218 L516 218 L516 242" stroke="#092B57" stroke-width="5" stroke-linecap="round"/>
+  <rect x="498" y="242" width="42" height="24" rx="7" fill="#092B57"/>
+  <circle cx="511" cy="254" r="6" fill="#EAF4FC"/>
+  <circle cx="527" cy="254" r="6" fill="#EAF4FC"/>
+  <path d="M460 282 C460 272 468 266 480 266 L502 266 C512 266 518 274 518 286 L518 342 L464 342 Z" fill="#092B57"/>
+  <rect x="478" y="342" width="22" height="26" fill="#8FA5BD"/>
+  <rect x="546" y="266" width="60" height="128" fill="#E3ECF5"/>
+  <!-- Door Step -->
+  <rect x="430" y="422" width="194" height="10" rx="4" fill="#B8C7D9" stroke="#092B57"/>
+  <!-- Right Van Panel Branding -->
+  <path d="M674 196 C698 178 756 178 780 196 C756 214 698 214 674 196 Z" fill="#EAF4FC" stroke="#092B57" stroke-width="2"/>
+  <circle cx="727" cy="196" r="11" fill="#1268B3"/>
+  <circle cx="727" cy="196" r="4.5" fill="#092B57"/>
+  <rect x="652" y="232" width="152" height="32" rx="8" fill="#092B57"/>
+  <text x="728" y="252" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">MOBILE EYE CLINIC</text>
+  <text x="728" y="284" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#092B57">Quality Eye Care Closer to You</text>
+  <!-- Wheels -->
+  <circle cx="244" cy="422" r="46" fill="#17263B"/>
+  <circle cx="244" cy="422" r="27" fill="#DCE4EE"/>
+  <circle cx="244" cy="422" r="10" fill="#092B57"/>
+  <circle cx="714" cy="422" r="46" fill="#17263B"/>
+  <circle cx="714" cy="422" r="27" fill="#DCE4EE"/>
+  <circle cx="714" cy="422" r="10" fill="#092B57"/>
+  <!-- Coming Soon Accent Badge -->
+  <rect x="44" y="44" width="144" height="32" rx="16" fill="#FFC928"/>
+  <text x="116" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800" letter-spacing="1" fill="#092B57">COMING SOON</text>
+</svg>

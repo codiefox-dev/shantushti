@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" fill="none">
+  <rect width="640" height="440" fill="#F5F7FA"/>
+  <ellipse cx="220" cy="322" rx="110" ry="16" fill="#092B57" fill-opacity="0.08"/>
+  <ellipse cx="430" cy="316" rx="105" ry="14" fill="#1268B3" fill-opacity="0.1"/>
+  <defs>
+    <radialGradient id="contactLensGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#EAF4FC" stop-opacity="0.85"/>
+      <stop offset="85%" stop-color="#9BD0F5" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1268B3" stop-opacity="0.75"/>
+    </radialGradient>
+  </defs>
+  <!-- Sleek Dual Lens Case -->
+  <rect x="116" y="218" width="210" height="90" rx="45" fill="#FFFFFF" stroke="#D1E6F7" stroke-width="2"/>
+  <circle cx="168" cy="263" r="36" fill="#092B57"/>
+  <circle cx="168" cy="263" r="24" fill="#1268B3" fill-opacity="0.45"/>
+  <circle cx="274" cy="263" r="36" fill="#1268B3"/>
+  <circle cx="274" cy="263" r="24" fill="#EAF4FC" fill-opacity="0.45"/>
+  <text x="168" y="268" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">L</text>
+  <text x="274" y="268" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">R</text>
+  <!-- Soft Contact Lens 1 -->
+  <ellipse cx="416" cy="240" rx="74" ry="38" fill="url(#contactLensGrad)" stroke="#1268B3" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M354 234 C376 212 456 212 478 234" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <!-- Soft Contact Lens 2 -->
+  <ellipse cx="472" cy="176" rx="58" ry="30" fill="url(#contactLensGrad)" stroke="#1268B3" stroke-opacity="0.45" stroke-width="1.8"/>
+  <path d="M424 170 C442 154 502 154 520 170" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <text x="320" y="396" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2.2" fill="#4A5B71">CLINICAL FITTING · SAMPLE PREVIEW</text>
+</svg>
